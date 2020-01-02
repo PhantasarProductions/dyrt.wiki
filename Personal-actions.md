@@ -9,7 +9,7 @@ Character | Ability | Description
 ![Rebecca](https://i.gjcdn.net/data/games/0/188/20688/media/game-description/5d0a396914304-crtpjtpd.png) | Scare | Rebecca can put the encounter gauge to 0, effectively turning off the random encounters for the area she's in (assuming there were random encounters in the first place). However every dungeon has a secret stat named a travel level, and the party's travel level must top the map's travel level, or else this ability will not work. The party's Travel levels will increase every time you pick up a travel emblem. Also note that the chosen difficulty setting can also be a deciding factor sometimes.
 ![Dernor](https://i.gjcdn.net/data/games/0/188/20688/media/game-description/5d0a39698da48-z7eetumc.png) | Nature's secrets | When nature causes illusions Dernor will see how things really are (no button for this ability, it just automatically triggers when Dernor is in the lead).
 ![Merya](https://i.gjcdn.net/data/games/0/188/20688/media/game-description/5d0a396a1c162-isfqjs3f.png) | Scan for secrets | Merya will try to scan the area and when secrets are they they will be marked for a few seconds.
-![Aziella](https://i.gjcdn.net/data/games/0/188/20688/media/game-description/5d0a396b0ee8d-ahkusenv.png) | Shoot | Aziëlla can shoot some far away targets, causing some effects. 
+![Aziella](https://i.imgur.com/24VrWoQ.png) | Shoot | Aziëlla can shoot some far away targets, causing some effects. 
 
 Characters who only join you on a temporary basis (so-called "guest characters") cannot perform any personal actions.
 
