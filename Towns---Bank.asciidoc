@@ -4,7 +4,7 @@ image::https://user-images.githubusercontent.com/11202073/71684178-0b3ac780-2d95
 
 At the bank you can store and withdraw money. Just click a number and based on the position the number of money will be transferred. Each time you click a digit the transfer takes place. If you do so with your cash you deposit money, if you do so on the bank balance you withdraw. 
 
-Please note that the limit of cash is 300,000,000 shilders in the easy mode 30,000,000 shilders in the casual mode and 3,000,000 shilders. The limit for money on the bank is one billion shilders on all three difficulty modes.
+Please note that the limit of cash is _300,000,000 shilders_ in the easy mode _30,000,000 shilders_ in the casual mode and _3,000,000 shilders_ in the hard mode. The limit for money on the bank is _one billion shilders_ on all three difficulty modes.
 
 Why would you want to store money on the bank?
 - When you are wiped out in battle you will respawn at the latest savespot, however in the casual mode your cash money will be halved and in the hard mode even brought back to ZERO... Money on the bank however is safe under all circumstances.
