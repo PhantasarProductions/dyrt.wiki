@@ -2,7 +2,7 @@ Personal actions are non-combat abilities. Each character can have one unique no
 
 Character | Ability | Description
 ---|---|---
-![Eric](https://i.gjcdn.net/data/games/0/188/20688/media/game-description/5d0a396668b12-cuyuyync.png) | Looking for trouble | Eric can cause an instant encounter with this ability (providing there are random encounters where you are) or open the red seals in order to fight the boss sealed inside. However Eric can only use this ability once he obtained the Red Staff.
+![Eric](https://i.imgur.com/MRwFosU.png) | Looking for trouble | Eric can cause an instant encounter with this ability (providing there are random encounters where you are) or open the red seals in order to fight the boss sealed inside. However Eric can only use this ability once he obtained the Red Staff.
 ![Irravonia](https://i.gjcdn.net/data/games/0/188/20688/media/game-description/5d0a3967c3bbf-rsbgkzqh.png) | Fly | Irravonia can fly over small gaps (64 pixels max), and therefore reach spots you can otherwise not reach
 ![Brendor](https://i.imgur.com/3fFFKsA.png) | Hammer Crush | Brendor can break weak walls and crumble them completely in order to reveal the area behind.
 ![Seelah Gandra](https://i.gjcdn.net/data/games/0/188/20688/media/game-description/5d0a3968ad01c-eweaknrt.png) | Whip Hook-on | Seelah Gandra can use her whip to hook on poles to get over gaps (and is not bound to any pixel limit like Irravonia, but there must be a pole for her to hook on).
