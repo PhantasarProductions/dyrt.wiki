@@ -13,6 +13,7 @@ Item cap | 50 | 25 | 5
 AP Reset | If less than base fill it up | Resets to base every time | If more than base, reset to base
 Magic stone drop rate | 1 each 5 kills | 1 each 25 kills | 1 each 125 kills
 Skill Exp | (2) | (2) | (2)
+Skill level cap | 1000 | 250 | 100
 Rebecca Scare rate | A few extra bonus points on comparing with map travel level | N/A | Few points penalty on comparing with map travel level
 Sell price/buy price ratio | 100% | 50% | 33.333%
 Treasure(3) | A lot, and rarely disappear permanently | Medium, and sometimes disappear | Rare, and every bag you take will never be back
