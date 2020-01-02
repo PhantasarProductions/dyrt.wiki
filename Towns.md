@@ -22,7 +22,7 @@ Stone masters are individuals who can use magic stones to empower your party. Ma
 # Notes for experienced RPG players:
 
 - You cannot store items in the bank, like many RPG offer. That is because the inventory system the game offers doesn't require it.
-- There are no inns in this game, and if you find any, they are only there for scenario purposes, but have no actual function. Since the blue and green savespots already restore you HP and VIT completely, there is no need for them.
+- There are no inns in this game, and if you find any, they are only there for scenario purposes, but have other than that no actual function. Since the blue and green savespots already restore you HP and VIT completely, there is no need for them.
 
 
 
