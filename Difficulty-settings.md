@@ -16,6 +16,7 @@ Skill Exp | (2) | (2) | (2)
 Rebecca Scare rate | A few extra bonus points on comparing with map travel level | N/A | Few points penalty on comparing with map travel level
 Sell price/buy price ratio | 100% | 50% | 33.333%
 Treasure(3) | A lot, and rarely disappear permanently | Medium, and sometimes disappear | Rare, and every bag you take will never be back
+Oversoul | Never | 10 kills of same enemy | 5 kills of same enemy
 
 
 
@@ -23,6 +24,8 @@ Notes:
 1 = What is not counted is that when you play the New Game+ you get a bonus of 1 on the level cap increment.
 2 = The number of skill experience points needed to make your skills level up varies per difficulty level. Also note that unlocking new abilities based on Skill Experience can have different requirements per difficulty level.
 3 = This only counts for random treasures that you find in bags. Treasure chests are mostly always there, although some chests containing nice bonus items may not be present in the harder modes.
+
+The statistics of the enemies is the same in all three difficulty settings, but their AI configuration may differ a little based on the chosen difficulty. In the hard mode enemies are more likely to use strong attacking or healing moves than in the easy mode, and sometimes some strong moves used in the hard mode are never used in the easy mode at all. In the easy mode the enemy is also more likely to waste turns, which may not easily happen in the hard mode.
 
 
 For the story line it does not matter at all which difficulty you choose, that will always be the same. Nor does it affect the availability of optional bosses and dungeons. On occasion it *is* possible a few puzzles will have a harder version of itself when playing the harder difficulty modes. 
