@@ -17,6 +17,7 @@ Rebecca Scare rate | A few extra bonus points on comparing with map travel level
 Sell price/buy price ratio | 100% | 50% | 33.333%
 Treasure(3) | A lot, and rarely disappear permanently | Medium, and sometimes disappear | Rare, and every bag you take will never be back
 Oversoul | Never | 10 kills of same enemy | 5 kills of same enemy
+Cash limit | 300,000,000 shilders | 30,000,000 shilders | 3,000,000 shilders.
 
 
 
