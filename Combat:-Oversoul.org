@@ -1,0 +1,5 @@
+(Oversoul is non-existent in the easy mode, therefore oversoul related achievements cannot be obtained in the Easy mode).
+
+Oversoul is a state an enemy can get in when you kill enemies of the same kind a certain number of times. That would be 10 in casual mode and 5 in hard mode. In this mode enemies are a lot stronger an on occasion even their AI may act a bit different. Only one enemy of the same kind can go into oversoul, however if you have enemies of multiple kinds then multiple oversoul enemies are possible.
+
+HP is completely refilled when an enemy enters the oversoul state. On rare occasions the enemy's AI may act differently in oversoul state. Not all enemies can go into oversoul state... Some enemies you meet at the start cannot (and bosses can not go oversoul either)... 
