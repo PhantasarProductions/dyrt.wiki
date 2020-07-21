@@ -1,0 +1,3 @@
+Portrait | Character Description | In game
+----|----|----
+![Eric](https://i.gjcdn.net/data/games/0/188/20688/media/game-description/5d0a396668b12-cuyuyync.png) | *Eric Sylvertin* is the game's main protagonist. Plagued by an inferiority complex because his sister is technically better than him in anything. His strong will to prove himself always spells trouble, but there's more to him than he could believe himself | In combat Eric may appear an average character, but don't be fooled. He can learn the most powerful magic spells in the game (yes even topping Irravonia and Scyndi who are both magic based characters), and he has a few secrets hidden in the game that can become very nice when unlocked. So don't cast him aside too quickly.
