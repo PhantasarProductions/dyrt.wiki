@@ -20,6 +20,10 @@ These work the same as in the regular game. They also make it so that you don't 
 
 That speaks for themselves I guess. If you kill the boss at level 100, one of your characters might unlock the ability he/she would normally have to kill a sealed boss for. However, if the game rolled a character who already unlocked that on a previous run... bad luck....
 
+# Scharum
+
+When you played the normal game, you should have encountered Scharum... At least if you've searched the game well enough. Defeating him will get you some extra abilities, you'd otherwise not get... These moves have the same requirement in The True Abyss. Scharum will appear on floors 30, 60 and 90. Yes, on these floors you'll also meet a boss. In order to reach Scharum you must defeat the boss on that floor first.
+
 # Yellow Orbs
 
 When using a yellow orb, the next things happen
