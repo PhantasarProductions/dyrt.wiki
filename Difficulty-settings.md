@@ -11,7 +11,7 @@ Level cap increment by travel emblems(1) | 5 | 4 | 3
 Money loss on wipe-out | 0% | 50% | 100%
 Item cap | 50 | 25 | 5
 AP Reset | If less than base fill it up | Resets to base every time | If more than base, reset to base
-Magic stone drop rate | 1 each 5 kills | 1 each 25 kills | 1 each 125 kills
+Magic stone drop rate | 1 each 5 kills | 1 each 25 kills and oversoul enemies will ALWAYS drop one | 1 each 125 kills
 Skill Exp | (2) | (2) | (2)
 Skill level cap | 1000 | 250 | 100
 Rebecca Scare rate | A few extra bonus points on comparing with map travel level | N/A | Few points penalty on comparing with map travel level
