@@ -1,3 +1,9 @@
+Game Jolt support has been removed from the game, and the game itself is even planned for removal from Game Jolt in the future.
+As such NOTHING you read on this page does apply anymore, and this page will in the future also be removed!
+
+---
+
+
 This game has support for the Game Jolt API. 
 But there are a few limitations for security reasons, but also some bonuses....
 
