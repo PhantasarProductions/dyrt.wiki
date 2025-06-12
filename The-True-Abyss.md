@@ -1,5 +1,3 @@
-#NOTICE: This article is still under construction. Sections may therefore be changed drastically, as this entire feature is still a WIP.
-
 You may have seen "New Game: The True Abyss" as a disabled feature in the main menu and wonder about what it is.
 
 The True Abyss will get unlocked if you complete "The Abyss" sidequest in the regular game (or in the New Game+). The True Abyss is nothing more but an endless game of 100 floors of which most of them are randomly generated. Beating the boss on floor #100, will just allow you to reset to floor #1, and well, that's it.
