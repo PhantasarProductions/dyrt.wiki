@@ -15,16 +15,19 @@ These work the same as in the regular game. They also make it so that you don't 
 # Towns
 
 "Town" is a big word, but there will be stands to fulfill all your needs. An item shop, a bank, stone masters, that kind of stuff.
+You will get into a town each 15 floors, however as you will also meet bosses each 10 floors, bosses may appear in town. You cannot use the town's services prior to defeating the boss.
 
 # Bosses
 
-That speaks for themselves I guess. If you kill the boss at level 100, one of your characters might unlock the ability he/she would normally have to kill a sealed boss for. However, if the game rolled a character who already unlocked that on a previous run... bad luck....
+That speaks for themselves I guess. You meet a boss each 10 floors. If you kill the boss at floor 100, one of your characters might unlock the ability he/she would normally have to kill a sealed boss for. However, if the game rolled a character who already unlocked that on a previous run... bad luck....
 
 # Scharum
 
 When you played the normal game, you should have encountered Scharum... At least if you've searched the game well enough. Defeating him will get you some extra abilities, you'd otherwise not get... These moves have the same requirement in The True Abyss. Scharum will appear on floors 30, 60 and 90. Yes, on these floors you'll also meet a boss. In order to reach Scharum you must defeat the boss on that floor first.
 
 # Yellow Orbs
+
+Yellow orbs can be found each five floors.
 
 When using a yellow orb, the next things happen
 1. You'll go back to floor #1
@@ -33,14 +36,14 @@ When using a yellow orb, the next things happen
 4. Bosses and travel emblems will reset, your level cap however will not. Please note M (1000) is the ultimate level cap, so once that's reached, travel emblems won't have much value anymore.
 5. Inventory and money will just transfer to the new cycle
 
-
+Knowing when it's unwise to move on, and when to reset is part of the strategy in the True Abyss.
 
 # Another notice
 
-All non-combat personal actions have been disabled in the True Abyss... So Irravonia can't use her fly ability there, nor can Scyndi use her whip to reach far away points. You can just put in the lead who you like to see there.
+All non-combat personal actions have been disabled in the True Abyss... So Irravonia can't use her fly ability there, nor can Scyndi use her whip to reach far away points. You can just put in the lead who you like to see there, it simply won't matter
 
 
 
 # Final words
 
-It's up to you to take on the True Abyss or not. It's only a little extra, but never meant to be spectacular. The True Abyss cannot influence the normal game or vice versa (other than unlocking the place). If you want to get all trophies on Game Jolt complete though it would be a good idea to take the place on, as some achievements and thus their Game Jolt trophy counterparts can only be obtained here.
+It's up to you to take on the True Abyss or not. It's only a little extra, but never meant to be spectacular. The True Abyss cannot influence the normal game or vice versa (other than unlocking the place). If you want a better medal score (which also influences other games of mine), it can be a good idea to take it on, though.
